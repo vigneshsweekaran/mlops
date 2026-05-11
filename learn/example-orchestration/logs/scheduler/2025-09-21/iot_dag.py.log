@@ -1,0 +1,165 @@
+[2025-09-21T08:33:01.445+0000] {processor.py:186} INFO - Started process (PID=31) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:01.448+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:33:01.454+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:33:01.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:01.473+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:33:01.472+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:33:01.474+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:01.503+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.063 seconds
+[2025-09-21T08:33:32.281+0000] {processor.py:186} INFO - Started process (PID=94) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:32.284+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:33:32.291+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:33:32.291+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:32.301+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:33:32.300+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:33:32.301+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:33:32.329+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.054 seconds
+[2025-09-21T08:34:02.362+0000] {processor.py:186} INFO - Started process (PID=157) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:02.363+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:34:02.367+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:34:02.366+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:02.374+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:34:02.373+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:34:02.374+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:02.386+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.031 seconds
+[2025-09-21T08:34:32.578+0000] {processor.py:186} INFO - Started process (PID=220) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:32.579+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:34:32.582+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:34:32.581+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:32.592+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:34:32.589+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:34:32.592+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:34:32.608+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.039 seconds
+[2025-09-21T08:35:02.655+0000] {processor.py:186} INFO - Started process (PID=283) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:02.656+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:35:02.658+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:02.658+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:02.665+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:02.664+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:35:02.666+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:02.677+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.028 seconds
+[2025-09-21T08:35:33.617+0000] {processor.py:186} INFO - Started process (PID=346) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:33.618+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:35:33.621+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:33.621+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:33.629+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:33.628+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/iot_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/iot_dag.py", line 77, in <module>
+    html_content=create_email_content(),
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/iot_dag.py", line 32, in create_email_content
+    ti = kwargs['ti']
+         ~~~~~~^^^^^^
+KeyError: 'ti'
+[2025-09-21T08:35:33.630+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:33.646+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.035 seconds
+[2025-09-21T08:35:53.440+0000] {processor.py:186} INFO - Started process (PID=409) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:53.441+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:35:53.445+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.444+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:53.457+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:35:53.531+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.530+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:iot_data_pipeline
+[2025-09-21T08:35:53.534+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.534+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:iot_data_pipeline
+[2025-09-21T08:35:53.536+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.536+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:iot_data_pipeline
+[2025-09-21T08:35:53.538+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.538+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:iot_data_pipeline
+[2025-09-21T08:35:53.540+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.539+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:iot_data_pipeline
+[2025-09-21T08:35:53.541+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.541+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:iot_data_pipeline
+[2025-09-21T08:35:53.543+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.543+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:iot_data_pipeline
+[2025-09-21T08:35:53.543+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.543+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:35:53.550+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.550+0000] {dag.py:3262} INFO - Creating ORM DAG for iot_data_pipeline
+[2025-09-21T08:35:53.550+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:35:53.550+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:35:53.560+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.127 seconds
+[2025-09-21T08:36:24.414+0000] {processor.py:186} INFO - Started process (PID=471) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:24.416+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:36:24.420+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:24.420+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:24.440+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:24.457+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:24.457+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:36:24.466+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:24.466+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:36:24.475+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.070 seconds
+[2025-09-21T08:36:55.363+0000] {processor.py:186} INFO - Started process (PID=534) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:55.364+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:36:55.367+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:55.366+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:55.380+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:36:55.397+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:55.397+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:36:55.408+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:36:55.408+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:36:55.417+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.060 seconds
+[2025-09-21T08:37:26.307+0000] {processor.py:186} INFO - Started process (PID=596) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:26.308+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:37:26.311+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:26.311+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:26.319+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:26.333+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:26.333+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:37:26.343+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:26.342+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:37:26.351+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.050 seconds
+[2025-09-21T08:37:57.141+0000] {processor.py:186} INFO - Started process (PID=659) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:57.143+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:37:57.148+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:57.147+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:57.165+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:37:57.188+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:57.188+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:37:57.207+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:37:57.207+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:37:57.222+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.093 seconds
+[2025-09-21T08:38:28.234+0000] {processor.py:186} INFO - Started process (PID=722) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:28.235+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:38:28.237+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:28.237+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:28.246+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:28.261+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:28.261+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:38:28.269+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:28.269+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:38:28.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.051 seconds
+[2025-09-21T08:38:59.018+0000] {processor.py:186} INFO - Started process (PID=785) to work on /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:59.020+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/iot_dag.py for tasks to queue
+[2025-09-21T08:38:59.023+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:59.023+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:59.033+0000] {processor.py:925} INFO - DAG(s) 'iot_data_pipeline' retrieved from /opt/airflow/dags/iot_dag.py
+[2025-09-21T08:38:59.049+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:59.048+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-21T08:38:59.059+0000] {logging_mixin.py:190} INFO - [2025-09-21T08:38:59.059+0000] {dag.py:4180} INFO - Setting next_dagrun for iot_data_pipeline to None, run_after=None
+[2025-09-21T08:38:59.071+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/iot_dag.py took 0.060 seconds
